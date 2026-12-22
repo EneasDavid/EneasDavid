@@ -7,28 +7,11 @@ Graduando em Ciência da Computação na UFAL. Gosto de construir sistemas que t
 [LinkedIn](https://www.linkedin.com/in/eneasdavid/) · [Portfólio](https://github.com/EneasDavid/portfolio)
 
 ```sql
-CREATE TABLE profile (
-    username  TEXT PRIMARY KEY,
-    name      TEXT NOT NULL,
-    location  TEXT,
-    role      TEXT,
-    focus     TEXT[],
-    stack     TEXT[],
-    learning  BOOLEAN NOT NULL DEFAULT TRUE
-);
-
-INSERT INTO profile (username, name, location, role, focus, stack)
-VALUES (
-    'EneasDavid',
-    'David Enéas Ferreira',
-    'Maceió, Brasil',
-    'Pesquisador e desenvolvedor backend',
-    ARRAY['Data Engineering', 'Data Science'],
-    ARRAY['Python', 'SQL', 'PostgreSQL', 'Go', 'Docker']
-);
-
--- Curiosidade: nunca fica NULL.
-SELECT name, focus, stack FROM profile WHERE learning = TRUE;
+SELECT *
+FROM engineers
+WHERE username = 'EneasDavid'
+  AND coffee_level > 0
+  AND drops_prod_on_friday = FALSE;
 ```
 
 ## O que estou construindo e estudando
@@ -37,12 +20,11 @@ SELECT name, focus, stack FROM profile WHERE learning = TRUE;
 - **Ciência de Dados:** análise exploratória, estatística e modelos. [Ciência de Dados](https://github.com/EneasDavid/Ciencia_de_dados), [Machine Learning](https://github.com/EneasDavid/aprendizadoMaquina) e [Deep Learning](https://github.com/EneasDavid/dl-2024-2).
 - **Backend:** APIs, integração de sistemas e automação. [Dbback](https://github.com/EneasDavid/Dbback) e [Memória Urbana Maceió](https://github.com/EneasDavid/memoria-urbana-maceio).
 
-## 🏆 Cursos e certificações
+## Cursos e certificações
 
-| Dados | Cloud e bancos de dados | Software e segurança |
-| :--- | :--- | :--- |
-| ![DataCamp](https://img.shields.io/badge/DataCamp-SQL%20Avan%C3%A7ado-03EF62?style=for-the-badge&logo=datacamp&logoColor=white) | ![Oracle Cloud](https://img.shields.io/badge/Oracle-Cloud%20Infrastructure-C74634?style=for-the-badge&logo=oracle&logoColor=white) | ![OxeTech](https://img.shields.io/badge/OxeTech-Back--End%20JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| ![DataCamp](https://img.shields.io/badge/DataCamp-Python%20Avan%C3%A7ado-03EF62?style=for-the-badge&logo=datacamp&logoColor=white) | ![Oracle MySQL](https://img.shields.io/badge/Oracle-Trilhas%20MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white) `1Z0-922` · `1Z0-908` · `1Z0-909` | ![NEES](https://img.shields.io/badge/NEES-Prote%C3%A7%C3%A3o%20de%20Dados-315B7D?style=for-the-badge) Proteção de Dados e Segurança da Informação |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" height="40" alt="DataCamp" /> | <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python" /> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="40" alt="Oracle" /> | <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="MySQL" /> | <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="JavaScript" /> | <img src="https://img.icons8.com/fluency/96/shield.png" height="40" alt="NEES Segurança" /> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <sub>**DataCamp**<br>SQL Avançado</sub> | <sub>**DataCamp**<br>Python Avançado</sub> | <sub>**Oracle**<br>Cloud Infrastructure</sub> | <sub>**Oracle MySQL**<br>`1Z0-922` · `908` · `909`</sub> | <sub>**OxeTech**<br>Back-End JS</sub> | <sub>**NEES**<br>Proteção de Dados e Segurança</sub> |
 
 ## Ferramentas
 
